@@ -189,5 +189,8 @@ def vague(numero):
 creer_defense("ids", nom="Fire Wall",
         prix=70, degats=10, portee=150, cadence=2,
         couleur="blanc", forme="antenne")
+creer_amelioration("ids", "A", nom="Mcafe", prix=50, cadence=1)
+creer_amelioration("ids", "B", nom="Avast", prix=45, portee=60)
+
 
 lancer(globals())   # ne touche pas à cette ligne : elle lance le jeu
