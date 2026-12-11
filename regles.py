@@ -166,6 +166,9 @@ def vague(numero):
         envoyer("rancongiciel")
     if numero >= 6:
         envoyer("chiffre")
+    if numero >= 4:
+        for i in range(numero // 2):
+            envoyer("ver")
 
 
 # =============================================================================
