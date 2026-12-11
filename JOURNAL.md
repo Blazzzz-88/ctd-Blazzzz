@@ -4,3 +4,4 @@ ap08 : ce que j'ai fait : Plusieurs Git push afin de mettre a jour les variables
        J'ai installer Thonny.
 ap08 : ce que j'ai appris : J'ai appris a faire une connexion ssh avec git hub et également a modifier des variables dans un code.
 ap08 : ce qui m'a bloque : Je n'ai pas reussi a trouver a quelle vague le boss apparait j'ai donc demander la solution pui ai compris.
+ap09 : je reprends sur le poste : Linux 
